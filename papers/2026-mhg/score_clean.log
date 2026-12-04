@@ -1,0 +1,5 @@
+[clean] list POSNoise_PatternList_Gmh_v0.2.txt; 394 reference documents
+[clean]  1000  pairs 30  acc 0.867  AUC 0.929  Cllr 0.594 (min 0.317, cal 0.277)
+[clean]  2000  pairs 12  acc 1.000  AUC 1.000  Cllr 0.148 (min 0.000, cal 0.148)
+[clean]  3000  pairs  6  acc 1.000  AUC 1.000  Cllr 0.000 (min 0.000, cal 0.000)
+[clean] wrote final\scores_clean.json

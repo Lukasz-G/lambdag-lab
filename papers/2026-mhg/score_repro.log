@@ -1,0 +1,5 @@
+[repro] list POSNoise_PatternList_Gmh_v0.2.txt; 398 reference documents
+[repro]  1000  pairs 30  acc 0.867  AUC 0.916  Cllr 0.632 (min 0.388, cal 0.244)
+[repro]  2000  pairs 12  acc 0.917  AUC 1.000  Cllr 0.176 (min 0.000, cal 0.176)
+[repro]  3000  pairs  6  acc 1.000  AUC 1.000  Cllr 0.000 (min 0.000, cal 0.000)
+[repro] wrote final\scores_repro.json

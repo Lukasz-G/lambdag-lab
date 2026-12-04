@@ -1,0 +1,1170 @@
+{
+ "mode": "repro",
+ "reference_documents": 398,
+ "list": "POSNoise_PatternList_Gmh_v0.2.txt",
+ "tokens_per_text": {
+  "Gottfried von Straßburg": 12550,
+  "Hartmann von Aue": 12728,
+  "Wolfram von Eschenbach": 12679
+ },
+ "test_3000": {
+  "lambda_same_mean": 480.10354650200253,
+  "lambda_diff_mean": -55.45323634544579
+ },
+ "slice200_lambda": {
+  "same": 28.537309025850913,
+  "diff": -13.694800544871296
+ },
+ "sweep": [
+  {
+   "tokens": 1000,
+   "train_pairs": 30,
+   "test_pairs": 30,
+   "test_same": 15,
+   "test_diff": 15,
+   "accuracy": 0.8666666666666667,
+   "AUC": 0.9155555555555557,
+   "F1": 0.8660714285714286,
+   "Cllr": 0.6320162138168793,
+   "Cllr_min": 0.3877576020247017,
+   "Cllr_cal": 0.24425861179217762
+  },
+  {
+   "tokens": 2000,
+   "train_pairs": 12,
+   "test_pairs": 12,
+   "test_same": 6,
+   "test_diff": 6,
+   "accuracy": 0.9166666666666666,
+   "AUC": 1.0,
+   "F1": 0.916083916083916,
+   "Cllr": 0.17574902843108503,
+   "Cllr_min": 0.0,
+   "Cllr_cal": 0.17574902843108503
+  },
+  {
+   "tokens": 3000,
+   "train_pairs": 6,
+   "test_pairs": 6,
+   "test_same": 3,
+   "test_diff": 3,
+   "accuracy": 1.0,
+   "AUC": 1.0,
+   "F1": 1.0,
+   "Cllr": 1.512140710944046e-06,
+   "Cllr_min": 0.0,
+   "Cllr_cal": 1.512140710944046e-06
+  }
+ ],
+ "grid": {
+  "authors": [
+   "Gottfried von Straßburg",
+   "Hartmann von Aue",
+   "Wolfram von Eschenbach"
+  ],
+  "rows": [
+   "Gottfried von Straßburg",
+   "Hartmann von Aue",
+   "Wolfram von Eschenbach"
+  ],
+  "raw": [
+   [
+    421.88193450931885,
+    -7.449416102412634,
+    -53.659265962396226
+   ],
+   [
+    24.090907694058018,
+    642.3973716189447,
+    174.30368510509305
+   ],
+   [
+    -36.69173498605724,
+    -164.30503456768054,
+    358.9376699758615
+   ]
+  ],
+  "calibrated": [
+   [
+    12.726267778127555,
+    -5.514357934003442,
+    -7.477635421912794
+   ],
+   [
+    -4.174331773810146,
+    22.095114349272265,
+    2.207627163104875
+   ],
+   [
+    -6.756750768701702,
+    -12.178545450692084,
+    10.052009845544182
+   ]
+  ]
+ },
+ "heatmap": {
+  "same": {
+   "lambda_G": 240.5843731907089,
+   "Lambda_G": 5.023636805982288,
+   "tokens": [
+    {
+     "surface": "moͮt",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.0357534495620349
+    },
+    {
+     "surface": "gewan",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.6204141219248696
+    },
+    {
+     "surface": "Da",
+     "emitted": "dâr",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 0.20830061357720547
+    },
+    {
+     "surface": "hete",
+     "emitted": "haben",
+     "upos": "AUX",
+     "masked": false,
+     "lam": -0.4729017152710069
+    },
+    {
+     "surface": "div",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.3916843107066093
+    },
+    {
+     "surface": "geſelleſchaft",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.45989454216058173
+    },
+    {
+     "surface": "fro",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -0.03440825332957148
+    },
+    {
+     "surface": "vn̄",
+     "emitted": "unte",
+     "upos": "CCONJ",
+     "masked": false,
+     "lam": 0.018945892047099344
+    },
+    {
+     "surface": "ſêre",
+     "emitted": "sêre",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 2.7266210036539986
+    },
+    {
+     "surface": "froͮde+haft",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -0.13062727713191724
+    },
+    {
+     "surface": "gehvtet",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 1.157743761795019
+    },
+    {
+     "surface": "vf",
+     "emitted": "ûf",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.23098916132211694
+    },
+    {
+     "surface": "daz",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": 0.13454563566689218
+    },
+    {
+     "surface": "groͮne",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -0.02160755652860079
+    },
+    {
+     "surface": "graſ",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.18632628601553933
+    },
+    {
+     "surface": "alſe",
+     "emitted": "all-sô",
+     "upos": "CCONJ",
+     "masked": false,
+     "lam": -0.26897864020636914
+    },
+    {
+     "surface": "iegelicheſ",
+     "emitted": "iè-ge-lich",
+     "upos": "DET",
+     "masked": false,
+     "lam": 0.04548229439823562
+    },
+    {
+     "surface": "wille",
+     "emitted": "wille",
+     "upos": "NOUN",
+     "masked": false,
+     "lam": -0.7040109677791554
+    },
+    {
+     "surface": "waſ",
+     "emitted": "wësen",
+     "upos": "AUX",
+     "masked": false,
+     "lam": 1.819349075449385
+    },
+    {
+     "surface": "da",
+     "emitted": "dâr/+nâh",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 1.752843941401372
+    },
+    {
+     "surface": "nach",
+     "emitted": "nâh/dâr+",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 0.693986734862349
+    },
+    {
+     "surface": "alſ",
+     "emitted": "all-sô",
+     "upos": "CCONJ",
+     "masked": false,
+     "lam": -0.002123747105741718
+    },
+    {
+     "surface": "ieglicheſ",
+     "emitted": "iè-ge-lich",
+     "upos": "DET",
+     "masked": false,
+     "lam": 0.390269310788461
+    },
+    {
+     "surface": "gêr",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.19537166827098812
+    },
+    {
+     "surface": "zefroͮden",
+     "emitted": "ze+vröu(we)de",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.08724268358393886
+    },
+    {
+     "surface": "ſtv̂nt",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.09658007359550819
+    },
+    {
+     "surface": "da",
+     "emitted": "dâr/+nâh",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 0.34742303575429034
+    },
+    {
+     "surface": "nach",
+     "emitted": "nâh/dâr+",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -0.3254197202456758
+    },
+    {
+     "surface": "lac",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.5376108653647014
+    },
+    {
+     "surface": "er",
+     "emitted": "ër",
+     "upos": "PRON",
+     "masked": false,
+     "lam": 0.11232690579867034
+    },
+    {
+     "surface": "die",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.3152099263448866
+    },
+    {
+     "surface": "richen",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -0.26432330434490736
+    },
+    {
+     "surface": "lagen",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.4940505768746555
+    },
+    {
+     "surface": "rîche",
+     "emitted": "©",
+     "upos": "ADV",
+     "masked": true,
+     "lam": -0.521265054379495
+    },
+    {
+     "surface": "die",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.16498456985257492
+    },
+    {
+     "surface": "hofſchen",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -0.18261349236170393
+    },
+    {
+     "surface": "hofſchliche",
+     "emitted": "©",
+     "upos": "ADV",
+     "masked": true,
+     "lam": 0.039400501804470474
+    },
+    {
+     "surface": "diſe",
+     "emitted": "dise",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.35275921697674073
+    },
+    {
+     "surface": "lagen",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.5418083642533542
+    },
+    {
+     "surface": "vnder",
+     "emitted": "unter",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.31367596441744405
+    },
+    {
+     "surface": "ſiden",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.3903448945155522
+    },
+    {
+     "surface": "da",
+     "emitted": "dâr",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -0.12871578426580998
+    },
+    {
+     "surface": "iene",
+     "emitted": "jèner",
+     "upos": "DET",
+     "masked": false,
+     "lam": 0.07826792472559745
+    },
+    {
+     "surface": "vnder",
+     "emitted": "unter",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.0767049320279787
+    },
+    {
+     "surface": "bloͮmen",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.25283885306705406
+    },
+    {
+     "surface": "anderſwa",
+     "emitted": "©",
+     "upos": "ADV",
+     "masked": true,
+     "lam": -0.23085712403837708
+    },
+    {
+     "surface": "div",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.8969441402354255
+    },
+    {
+     "surface": "linde",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.3810477900828611
+    },
+    {
+     "surface": "waſ",
+     "emitted": "wësen",
+     "upos": "AUX",
+     "masked": false,
+     "lam": -0.09146418763809488
+    },
+    {
+     "surface": "genoͮger",
+     "emitted": "ge-nuog(e)",
+     "upos": "ADJ",
+     "masked": false,
+     "lam": 0.6958452811791016
+    },
+    {
+     "surface": "dâch",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.25668397526637626
+    },
+    {
+     "surface": "genoͮge",
+     "emitted": "ge-nuog(e)",
+     "upos": "ADJ",
+     "masked": false,
+     "lam": 0.40970789587206197
+    },
+    {
+     "surface": "man",
+     "emitted": "man",
+     "upos": "PRON",
+     "masked": false,
+     "lam": 0.6349094146481303
+    },
+    {
+     "surface": "gehv̂tet",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.046309456853471265
+    },
+    {
+     "surface": "ſach",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.20336624937716627
+    },
+    {
+     "surface": "mit",
+     "emitted": "mit",
+     "upos": "ADP",
+     "masked": false,
+     "lam": 0.6287891108795634
+    },
+    {
+     "surface": "loͮp+groͮnen",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": 0.16260074454701776
+    },
+    {
+     "surface": "eſten",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.17367021557757073
+    },
+    {
+     "surface": "von",
+     "emitted": "von",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.17754138731341032
+    },
+    {
+     "surface": "geſinde",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.03262401463685541
+    }
+   ],
+   "top_kept": [
+    [
+     "unte",
+     138,
+     34.24
+    ],
+    [
+     "sîn",
+     67,
+     28.6
+    ],
+    [
+     "sô",
+     28,
+     22.94
+    ],
+    [
+     "sêre",
+     11,
+     22.01
+    ],
+    [
+     "ir(e)",
+     43,
+     21.33
+    ],
+    [
+     "manig",
+     15,
+     18.87
+    ],
+    [
+     "mit(e)/hièr+",
+     6,
+     17.28
+    ],
+    [
+     "wësen",
+     37,
+     14.65
+    ],
+    [
+     "hièr/+mit(e)",
+     6,
+     14.61
+    ],
+    [
+     "wol(e)",
+     19,
+     13.48
+    ],
+    [
+     "swër",
+     9,
+     12.93
+    ],
+    [
+     "man",
+     16,
+     12.56
+    ]
+   ],
+   "bottom_kept": [
+    [
+     "dîn",
+     6,
+     -6.71
+    ],
+    [
+     "âne",
+     7,
+     -7.96
+    ],
+    [
+     "ane",
+     26,
+     -9.48
+    ],
+    [
+     "ze",
+     13,
+     -10.55
+    ],
+    [
+     "mügen",
+     7,
+     -13.11
+    ],
+    [
+     "wër",
+     9,
+     -14.78
+    ],
+    [
+     "ir",
+     16,
+     -35.27
+    ],
+    [
+     "dû",
+     15,
+     -51.65
+    ]
+   ]
+  },
+  "diff": {
+   "lambda_G": -104.74292629309592,
+   "Lambda_G": -9.647982233927005,
+   "tokens": [
+    {
+     "surface": "moͮt",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.3260928246059407
+    },
+    {
+     "surface": "gewan",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.03700370430053679
+    },
+    {
+     "surface": "Da",
+     "emitted": "dâr",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -1.0699580881261546
+    },
+    {
+     "surface": "hete",
+     "emitted": "haben",
+     "upos": "AUX",
+     "masked": false,
+     "lam": 0.7515552352642332
+    },
+    {
+     "surface": "div",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": 0.07516657087559799
+    },
+    {
+     "surface": "geſelleſchaft",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.32304635181127217
+    },
+    {
+     "surface": "fro",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": 0.27344990592876545
+    },
+    {
+     "surface": "vn̄",
+     "emitted": "unte",
+     "upos": "CCONJ",
+     "masked": false,
+     "lam": 0.6446825995333972
+    },
+    {
+     "surface": "ſêre",
+     "emitted": "sêre",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 0.23727896817453278
+    },
+    {
+     "surface": "froͮde+haft",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -1.1441350010287605
+    },
+    {
+     "surface": "gehvtet",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.24490611678698898
+    },
+    {
+     "surface": "vf",
+     "emitted": "ûf",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.4071922280604918
+    },
+    {
+     "surface": "daz",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.7888245366149838
+    },
+    {
+     "surface": "groͮne",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": 0.2819562576109425
+    },
+    {
+     "surface": "graſ",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.4101708681564453
+    },
+    {
+     "surface": "alſe",
+     "emitted": "all-sô",
+     "upos": "CCONJ",
+     "masked": false,
+     "lam": 0.1946445423150857
+    },
+    {
+     "surface": "iegelicheſ",
+     "emitted": "iè-ge-lich",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.5940971475288497
+    },
+    {
+     "surface": "wille",
+     "emitted": "wille",
+     "upos": "NOUN",
+     "masked": false,
+     "lam": -0.9394717141119782
+    },
+    {
+     "surface": "waſ",
+     "emitted": "wësen",
+     "upos": "AUX",
+     "masked": false,
+     "lam": 0.3690152621851131
+    },
+    {
+     "surface": "da",
+     "emitted": "dâr/+nâh",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -2.151357590159652
+    },
+    {
+     "surface": "nach",
+     "emitted": "nâh/dâr+",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -2.2549840458669403
+    },
+    {
+     "surface": "alſ",
+     "emitted": "all-sô",
+     "upos": "CCONJ",
+     "masked": false,
+     "lam": 0.1776495217206997
+    },
+    {
+     "surface": "ieglicheſ",
+     "emitted": "iè-ge-lich",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.9780217302154197
+    },
+    {
+     "surface": "gêr",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.5289280349918681
+    },
+    {
+     "surface": "zefroͮden",
+     "emitted": "ze+vröu(we)de",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.02939270412840376
+    },
+    {
+     "surface": "ſtv̂nt",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.08221026176924583
+    },
+    {
+     "surface": "da",
+     "emitted": "dâr/+nâh",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -2.2593578689932365
+    },
+    {
+     "surface": "nach",
+     "emitted": "nâh/dâr+",
+     "upos": "ADV",
+     "masked": false,
+     "lam": -2.78553940237361
+    },
+    {
+     "surface": "lac",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.6642547790037424
+    },
+    {
+     "surface": "er",
+     "emitted": "ër",
+     "upos": "PRON",
+     "masked": false,
+     "lam": -0.4221006748370425
+    },
+    {
+     "surface": "die",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.4428632904488813
+    },
+    {
+     "surface": "richen",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -1.3247145838140177
+    },
+    {
+     "surface": "lagen",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.6213613520731154
+    },
+    {
+     "surface": "rîche",
+     "emitted": "©",
+     "upos": "ADV",
+     "masked": true,
+     "lam": 0.003293457465342514
+    },
+    {
+     "surface": "die",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": 0.16698390846391514
+    },
+    {
+     "surface": "hofſchen",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": -0.2940885465081986
+    },
+    {
+     "surface": "hofſchliche",
+     "emitted": "©",
+     "upos": "ADV",
+     "masked": true,
+     "lam": -0.4594473372467951
+    },
+    {
+     "surface": "diſe",
+     "emitted": "dise",
+     "upos": "DET",
+     "masked": false,
+     "lam": 1.049556660498493
+    },
+    {
+     "surface": "lagen",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.7056540281546783
+    },
+    {
+     "surface": "vnder",
+     "emitted": "unter",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.28232075963102865
+    },
+    {
+     "surface": "ſiden",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.8047490896719581
+    },
+    {
+     "surface": "da",
+     "emitted": "dâr",
+     "upos": "ADV",
+     "masked": false,
+     "lam": 0.42074959040017046
+    },
+    {
+     "surface": "iene",
+     "emitted": "jèner",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.5359170226659948
+    },
+    {
+     "surface": "vnder",
+     "emitted": "unter",
+     "upos": "ADP",
+     "masked": false,
+     "lam": 0.3464676217549686
+    },
+    {
+     "surface": "bloͮmen",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -1.1850144623351855
+    },
+    {
+     "surface": "anderſwa",
+     "emitted": "©",
+     "upos": "ADV",
+     "masked": true,
+     "lam": 0.42045411987738607
+    },
+    {
+     "surface": "div",
+     "emitted": "dër",
+     "upos": "DET",
+     "masked": false,
+     "lam": -0.323451870025979
+    },
+    {
+     "surface": "linde",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.25485321801207717
+    },
+    {
+     "surface": "waſ",
+     "emitted": "wësen",
+     "upos": "AUX",
+     "masked": false,
+     "lam": -0.055343837904093085
+    },
+    {
+     "surface": "genoͮger",
+     "emitted": "ge-nuog(e)",
+     "upos": "ADJ",
+     "masked": false,
+     "lam": -0.21942282811661912
+    },
+    {
+     "surface": "dâch",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": -0.5577180128007886
+    },
+    {
+     "surface": "genoͮge",
+     "emitted": "ge-nuog(e)",
+     "upos": "ADJ",
+     "masked": false,
+     "lam": -0.1788378511686051
+    },
+    {
+     "surface": "man",
+     "emitted": "man",
+     "upos": "PRON",
+     "masked": false,
+     "lam": 0.10109004396163238
+    },
+    {
+     "surface": "gehv̂tet",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": -0.20683401629445022
+    },
+    {
+     "surface": "ſach",
+     "emitted": "Ø",
+     "upos": "VERB",
+     "masked": true,
+     "lam": 0.35704280357972107
+    },
+    {
+     "surface": "mit",
+     "emitted": "mit",
+     "upos": "ADP",
+     "masked": false,
+     "lam": 0.15707886846368693
+    },
+    {
+     "surface": "loͮp+groͮnen",
+     "emitted": "@",
+     "upos": "ADJ",
+     "masked": true,
+     "lam": 0.8330079545443436
+    },
+    {
+     "surface": "eſten",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.25569540717117795
+    },
+    {
+     "surface": "von",
+     "emitted": "von",
+     "upos": "ADP",
+     "masked": false,
+     "lam": -0.6692497119317378
+    },
+    {
+     "surface": "geſinde",
+     "emitted": "#",
+     "upos": "NOUN",
+     "masked": true,
+     "lam": 0.28192900413404265
+    }
+   ],
+   "top_kept": [
+    [
+     "ich",
+     38,
+     27.23
+    ],
+    [
+     "wësen",
+     37,
+     23.01
+    ],
+    [
+     "unte",
+     138,
+     21.14
+    ],
+    [
+     "mit(e)/hièr+",
+     6,
+     14.83
+    ],
+    [
+     "ir",
+     16,
+     13.82
+    ],
+    [
+     "wol(e)",
+     19,
+     13.64
+    ],
+    [
+     "èin",
+     20,
+     13.6
+    ],
+    [
+     "hièr/+mit(e)",
+     6,
+     13.05
+    ],
+    [
+     "mann",
+     12,
+     12.84
+    ],
+    [
+     "mære",
+     6,
+     11.93
+    ],
+    [
+     "unter",
+     10,
+     11.9
+    ],
+    [
+     "âne",
+     7,
+     11.13
+    ]
+   ],
+   "bottom_kept": [
+    [
+     "zuo/dâr+",
+     5,
+     -13.9
+    ],
+    [
+     "dâr/+zuo",
+     5,
+     -14.69
+    ],
+    [
+     "wiè",
+     16,
+     -14.98
+    ],
+    [
+     "in",
+     27,
+     -22.06
+    ],
+    [
+     "ander",
+     10,
+     -24.17
+    ],
+    [
+     "all",
+     31,
+     -28.16
+    ],
+    [
+     "ër",
+     170,
+     -42.3
+    ],
+    [
+     "dër",
+     256,
+     -75.94
+    ]
+   ]
+  },
+  "questioned": "Gottfried von Straßburg",
+  "known_same": "Gottfried von Straßburg",
+  "known_diff": "Hartmann von Aue"
+ }
+}

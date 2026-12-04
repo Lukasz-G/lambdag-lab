@@ -4,3 +4,6 @@
 *.yml text
 *.tar.gz binary
 *.jsonl text
+*.npz binary
+*.png binary
+*.pdf binary

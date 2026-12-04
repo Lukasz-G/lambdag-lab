@@ -1,0 +1,36 @@
+mode clean seed 43 | gmh list: POSNoise_PatternList_Gmh_v0.2.txt
+reference: 358 documents (40 excluded: M008-G1 M009-N1 M013B-N1 M013O-N1 M106-N1 M121F-N1 M121G-N1 M121K-N1 M121N-N1 M121S-N1 M121V-G1 M121W-N1 M121y1-N M121y2-N M158-N1 M205A-N1 M205E-N1 M205M-N1 M205P-N1 M205S-N1 M205T-N1 M205W-N1 M226-N1 M312-G1 M314-G1 M315-G1 M317-G1 M319-G1 M325-G1 M334-G1 M336-G1 M341-G1 M342-G1 M343-G1 M357-G1 M359-G1 M541B-N M541H1-N M541H2-N M541S-N)
+reference pool: 16915 snippets from 358 documents
+calibration: 17 authors (15 with >=2 frags), 300 pairs (150 same / 150 different) at 3000w
+calibration Cllr_min: 0.251
+KCh: 85,895 tokens -> 28 fragments; file split at token 39,008
+KCh vs comparison: 28 x 90 fragments (20 texts)
+  KCh-vs-comparison row 1/28
+  KCh-vs-comparison row 2/28
+  KCh-vs-comparison row 3/28
+  KCh-vs-comparison row 4/28
+  KCh-vs-comparison row 5/28
+  KCh-vs-comparison row 6/28
+  KCh-vs-comparison row 7/28
+  KCh-vs-comparison row 8/28
+  KCh-vs-comparison row 9/28
+  KCh-vs-comparison row 10/28
+  KCh-vs-comparison row 11/28
+  KCh-vs-comparison row 12/28
+  KCh-vs-comparison row 13/28
+  KCh-vs-comparison row 14/28
+  KCh-vs-comparison row 15/28
+  KCh-vs-comparison row 16/28
+  KCh-vs-comparison row 17/28
+  KCh-vs-comparison row 18/28
+  KCh-vs-comparison row 19/28
+  KCh-vs-comparison row 20/28
+  KCh-vs-comparison row 21/28
+  KCh-vs-comparison row 22/28
+  KCh-vs-comparison row 23/28
+  KCh-vs-comparison row 24/28
+  KCh-vs-comparison row 25/28
+  KCh-vs-comparison row 26/28
+  KCh-vs-comparison row 27/28
+  KCh-vs-comparison row 28/28
+saved final\kch_vectors_clean_s43.npz

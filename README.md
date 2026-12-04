@@ -19,7 +19,7 @@ and token-level explainability heat maps.
 
 | Paper | Where | Reproduction kit |
 |---|---|---|
-| Stylometrie mit LambdaG für die mittelhochdeutsche Literatur (2026) | DHd | [`papers/2026-mhg/`](papers/2026-mhg/) *(backfill in progress)* |
+| *Stilometrie mit LambdaG für die mittelhochdeutsche Literatur* (DHd 2027, Marburg) | DHd | [`papers/2026-mhg/`](papers/2026-mhg/) |
 | *Grammar on Trial: Forensic Authorship Verification across Twenty-Three Languages and Three Genres* (CHR 2027, accepted) | CHR | [`papers/2027-chr/`](papers/2027-chr/) |
 | Journal long paper (in preparation) | TBD | [`papers/2027-journal/`](papers/2027-journal/) |
 | *Authorship verification for medieval manuscript witnesses. Grammar models, the scribal toll and the Kaiserchronik* (in preparation) | ZfdG | [`papers/2026-zfdg/`](papers/2026-zfdg/) |

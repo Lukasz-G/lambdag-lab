@@ -1,0 +1,66 @@
+mode repro seed 42 | gmh list: POSNoise_PatternList_Gmh_v0.2.txt
+  submitted input: Herbort_von_Fritzlar__Liet_von_Troye <- M341-G1.txt
+reference: 389 documents (9 excluded: M121F-N1 M121G-N1 M121K-N1 M121N-N1 M121S-N1 M121V-G1 M121W-N1 M121y1-N M121y2-N)
+reference pool: 20609 snippets from 389 documents
+calibration: 17 authors (14 with >=2 frags), 300 pairs (150 same / 150 different) at 3000w
+calibration Cllr_min: 0.281
+KCh: 85,895 tokens -> 28 fragments; file split at token 39,008
+  KCh row 1/28
+  KCh row 2/28
+  KCh row 3/28
+  KCh row 4/28
+  KCh row 5/28
+  KCh row 6/28
+  KCh row 7/28
+  KCh row 8/28
+  KCh row 9/28
+  KCh row 10/28
+  KCh row 11/28
+  KCh row 12/28
+  KCh row 13/28
+  KCh row 14/28
+  KCh row 15/28
+  KCh row 16/28
+  KCh row 17/28
+  KCh row 18/28
+  KCh row 19/28
+  KCh row 20/28
+  KCh row 21/28
+  KCh row 22/28
+  KCh row 23/28
+  KCh row 24/28
+  KCh row 25/28
+  KCh row 26/28
+  KCh row 27/28
+  KCh row 28/28
+KCh vs comparison: 28 x 79 fragments (20 texts)
+  KCh-vs-comparison row 1/28
+  KCh-vs-comparison row 2/28
+  KCh-vs-comparison row 3/28
+  KCh-vs-comparison row 4/28
+  KCh-vs-comparison row 5/28
+  KCh-vs-comparison row 6/28
+  KCh-vs-comparison row 7/28
+  KCh-vs-comparison row 8/28
+  KCh-vs-comparison row 9/28
+  KCh-vs-comparison row 10/28
+  KCh-vs-comparison row 11/28
+  KCh-vs-comparison row 12/28
+  KCh-vs-comparison row 13/28
+  KCh-vs-comparison row 14/28
+  KCh-vs-comparison row 15/28
+  KCh-vs-comparison row 16/28
+  KCh-vs-comparison row 17/28
+  KCh-vs-comparison row 18/28
+  KCh-vs-comparison row 19/28
+  KCh-vs-comparison row 20/28
+  KCh-vs-comparison row 21/28
+  KCh-vs-comparison row 22/28
+  KCh-vs-comparison row 23/28
+  KCh-vs-comparison row 24/28
+  KCh-vs-comparison row 25/28
+  KCh-vs-comparison row 26/28
+  KCh-vs-comparison row 27/28
+  KCh-vs-comparison row 28/28
+saved final\kch_vectors_repro.npz
+CONTROL vs cached vectors: max|dLamG_km| = 0.000e+00, max|dLamG| = 0.000e+00, column labels identical: True -> REPRODUCED
