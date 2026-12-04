@@ -3,7 +3,8 @@
 Scripts and frozen outputs behind Tabelle 2 and Abbildungen 1–4 of
 *Stilometrie mit LambdaG für die mittelhochdeutsche Literatur* (DHd 2027,
 Marburg). Paper link: *added upon publication.* The abstract cites the
-archived version of this repository that first contained this kit (1.1.0).
+archived version of this repository that first contained this kit, 1.1.0:
+[10.5281/zenodo.24821871](https://doi.org/10.5281/zenodo.24821871).
 The Middle High German pattern list, its builders and their provenance are in
 `posnoise_lists/`, `tools/` and `docs/posnoise_lists.md`.
 
